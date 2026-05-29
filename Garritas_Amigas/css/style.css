@@ -1,0 +1,536 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    transition: margin-left 0.3s ease; 
+   
+   
+    
+ 
+}
+
+/* Estilos para el header */
+    
+header {
+    display: flex;
+    justify-content: space-between; /* Espacio entre los elementos */
+    align-items: center; /* Centra los elementos verticalmente */
+    padding: 10px 20px;
+    background-color: #f8f8f8; /* Color de fondo del header */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  h2, img, .usuario-profile {
+    margin: 0 10px; /* Margen horizontal entre los elementos */
+  }
+  
+  .toggle-button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
+  .usuario-profile {
+    margin-left: auto; /* Empuja este elemento hacia la derecha */
+  }
+  
+  img {
+    height: 50px; /* Ajusta la altura de la imagen si es necesario */
+    width: auto; /* Mantiene la proporción de la imagen */
+  }
+  
+/* Estilos para el menu */
+
+
+.sidebar {
+    width: 250px;
+    background-color: #f4f4f4;
+    position: fixed;
+    top: 60px; /* Ajusta este valor para alinearlo con el header */
+    left: -300px; /* Oculto inicialmente */
+    transition: left 0.3s ease; /* Transición suave para el sidebar */
+    padding: 0px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+    height: calc(100% - 60px); /* Altura completa, ajustando para el header */
+    z-index: 1000; /* Asegura que esté encima de otros elementos */
+    transition: transform 0.3s ease; /* Transición suave para el sidebar */
+}
+
+.sidebar.active {
+    left: 0; /* Mostrar el sidebar */
+}
+
+            .content {
+                transition: margin-left 0.3s ease; /* Para hacer que el contenido principal se desplace */
+            }
+
+            .toggle-button {
+                background-color: #eff3ef;
+                color: rgb(15, 15, 15);
+                border: none;
+                padding: 10px;
+                cursor: pointer;
+                margin-bottom: 10px;
+            }
+
+            .sidebar.ul {
+                list-style: none;
+                padding: 0;
+
+            }
+
+            .slider li {
+                margin: 10px 0;
+            }
+
+            .slider a {
+                text-decoration: none;
+                color: #fcfbfb;
+            }
+
+            .logout-button {
+                margin-top: 20px;
+                display: block;
+                background-color: #ff4c4c;
+                color: white;
+                text-align: center;
+                padding: 10px;
+                border-radius: 5px;
+            }
+
+/* Estilos Mostrar_publicacion */
+
+.main_container {
+    color: #0a0a0a;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+        .publication {
+            background-color: #f4f4f4;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 10px;
+            margin: 10px;
+            width: calc(25% - 20px); /* Ancho del 25% menos márgenes */
+            box-sizing: border-box;
+        }
+
+        .image-slider {
+            position: relative;
+            overflow: hidden;
+            height: 200px; /* Ajusta la altura como desees */
+        }
+
+        .image-container {
+            display: flex; /* Flexbox para que las imágenes se alineen horizontalmente */
+            transition: transform 0.5s ease;
+        }
+
+        .slide {
+            min-width: 100%; /* Cada imagen ocupa el 100% del ancho del contenedor */
+            height: auto; /* Mantiene la proporción de la imagen */
+            opacity: 1; /* Muestra todas las imágenes */
+        }
+
+        .slider-button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.7);
+            border: none;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 5px;
+            z-index: 10;
+            font-size: 20px; /* Asegúrate de que el tamaño del texto sea visible */
+        }
+
+        .slider-button.prev {
+            left: 10px; /* Botón izquierdo */
+        }
+
+        .slider-button.next {
+            right: 10px; /* Botón derecho */
+        }
+
+
+/* register  */
+
+.container_register {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .container_register label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .container_register input[type="text"], input[type="password"], input[type="email"], select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .container_register button {
+            padding: 10px 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+
+        }
+        .container_register button:hover {
+            background-color: #218838;
+        }
+
+
+/* Loguin */
+ .container_login {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f4;
+            border-radius: 8px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .container_login label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .container_login input[type="email"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .container_login button {
+            padding: 10px 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .container_login button:hover {
+            background-color: #0056b3;
+        }
+
+/* Cambiar estados */
+        .change_status {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+        }
+        .label_status {
+            display: block;
+            margin: 10px 0 5px;
+        }
+        .select_status_form {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        .input_status[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+        }
+        .input_status[type="submit"]:hover {
+            background-color: #45a049;
+        }
+/* carrusel */
+.carousel-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%; /* Ancho total del contenedor */
+  }
+  
+  .carousel {
+    position: relative;
+    width: 100%; /* Ancho total de la pantalla */
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    height: 800px; /* Aumentar la altura del carrusel */
+  }
+  
+  .carousel-images {
+    display: flex;
+    flex-direction: column; /* Mantiene el diseño en columna */
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .carousel-images img {
+    width: 100%;
+    height: 800px; /* Aumentar la altura de cada imagen */
+    object-fit: cover;
+    margin: 0; /* Eliminamos cualquier margen que pueda separar las imágenes */
+  }
+  
+  /* Ajuste para los botones de navegación */
+  .carousel-button {
+    position: absolute;
+    top: 50%; /* Centramos verticalmente */
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: white;
+    font-size: 2rem;
+    padding: 0.5rem;
+    cursor: pointer;
+    z-index: 1;
+  }
+  
+  .carousel-button.prev {
+    left: 20px; /* Posición en el lado izquierdo */
+  }
+  
+  .carousel-button.next {
+    right: 20px; /* Posición en el lado derecho */
+  }
+  
+
+/* estilos modal */
+    /* Estilos para el modal */
+    .modal {
+        display: none; /* Oculto por defecto */
+        position: fixed; /* Fijo */
+        z-index: 1000; /* Sobre otros elementos */
+        left: 0;
+        top: 0;
+        width: 100%; /* Ancho completo */
+        height: 100%; /* Altura completa */
+        overflow: auto; /* Permitir scroll si es necesario */
+        background-color: rgba(0, 0, 0, 0.8); /* Fondo negro con opacidad */
+    }
+
+    .modal-content {
+        background-color: #fefefe;
+        margin: 15% auto; /* 15% desde la parte superior y centrado */
+        padding: 20px;
+        border: 1px solid #888;
+        width: 80%; /* Ancho del modal */
+        max-width: 600px; /* Ancho máximo */
+        border-radius: 5px;
+    }
+
+    .close-button {
+        color: #aaa;
+        float: right;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    .close-button:hover,
+    .close-button:focus {
+        color: black;
+        text-decoration: none;
+        cursor: pointer;
+    }
+    .ayuda-modal {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.ayuda-modal:hover {
+    background-color: #218838;
+}
+
+/* Modulo Responsable */
+
+.container_responsable {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.publication_responsable {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Registerylogin */
+
+
+.contenedor__todo{
+    background-image: url(../img/gatocoche3.jpg);
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    position: relative;
+}
+
+.caja__trasera{
+    width: 100%;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 0, 0, 0.5);
+
+}
+
+.caja__trasera div{
+    margin: 100px 40px;
+    color: rgb(6, 1, 1);
+    transition: all 500ms;
+}
+
+
+.caja__trasera div p,
+.caja__trasera button{
+    margin-top: 30px;
+}
+
+.caja__trasera div h3{
+    font-weight: 400;
+    font-size: 26px;
+}
+
+.caja__trasera div p{
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.caja__trasera button{
+    padding: 10px 40px;
+    border: 2px solid #fff;
+    font-size: 14px;
+    background: transparent;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+    outline: none;
+    transition: all 300ms;
+}
+
+.caja__trasera button:hover{
+    background: #fff;
+    color: #46A2FD;
+}
+
+/*Formularios*/
+
+.contenedor__login-register{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 380px;
+    position: relative;
+    top: -185px;
+    left: 10px;
+
+    /*La transicion va despues del codigo JS*/
+    transition: left 500ms cubic-bezier(0.175, 0.885, 0.320, 1.275);
+}
+
+.contenedor__login-register form{
+    width: 100%;
+    padding: 80px 20px;
+    background: white;
+    position: absolute;
+    border-radius: 20px;
+}
+
+.contenedor__login-register form h2{
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #46A2FD;
+}
+
+.contenedor__login-register form input{
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    background: #F2F2F2;
+    font-size: 16px;
+    outline: none;
+}
+
+.contenedor__login-register form button{
+    padding: 10px 40px;
+    margin-top: 40px;
+    border: none;
+    font-size: 14px;
+    background: #46A2FD;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+    outline: none;
+}
+
+
+
+
+.formulario__login{
+    opacity: 1;
+    display: block;
+}
+.formulario__register{
+    display: none;
+}
+
+
+
+@media screen and (max-width: 850px){
+
+    main{
+        margin-top: 50px;
+    }
+
+    .caja__trasera{
+        max-width: 350px;
+        height: 300px;
+        flex-direction: column;
+        margin: auto;
+    }
+
+    .caja__trasera div{
+        margin: 0px;
+        position: absolute;
+    }
+
+
+    /*Formularios*/
+
+    .contenedor__login-register{
+        top: -10px;
+        left: -5px;
+        margin: auto;
+    }
+
+    .contenedor__login-register form{
+        position: relative;
+    }
+}
